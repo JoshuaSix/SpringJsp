@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: Jobsite
+
+  mvc:
+    view:
+      prefix: /views/
+      suffix: .jsp
